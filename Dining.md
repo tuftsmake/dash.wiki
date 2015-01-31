@@ -1,11 +1,26 @@
-# General Approach
+## General Approach
 
 Our JS/JQuery-based scraper will look at [Tufts' official dining pages](http://menus.tufts.edu/foodpro/location.asp) to determine what's being served in the dining hall each day.
 
 To start, we can parse just the current day's meals in both Dewick and Carmichael and display those to the user. Then we can add the remaining locations, and save day-by-day navigation for last.
 
+## URLS
 
-# Notifications
+There's a desktop and a mobile version of each page. I haven't checked, but it's likely that there's a benefit to using one over the other.
+
+Desktop:
+<http://menus.tufts.edu/foodpro/longmenu.asp?sName=TUFTS+DINING&locationNum=11&locationName=Dewick-MacPhie+Dining+Center&dtdate=1%2F31%2F2015&mealName=Breakfast>
+
+Mobile:
+<http://menus.tufts.edu/fpmobile/longmenu.asp?sName=TUFTS+DINING&locationNum=11&locationName=Dewick-MacPhie+Dining+Center&dtdate=1%2F31%2F2015&mealName=Breakfast>
+
+Clicking a menu item brings you to a page with that item's nutritional information, like this:
+
+<http://menus.tufts.edu/foodpro/label.asp?locationNum=11&locationName=Dewick-MacPhie+Dining+Center&dtdate=1%2F31%2F2015&RecNumAndPort=031002%2A4>
+
+I'm not sure if Dewick, Carmichael and others share the same nutritional labels. Judging by the URL structure it seems they don't.
+
+## Notifications
 
 Because this is a webapp, push notifications probably won't be possible. Instead, we can notify users when their favorite food will be served within the next 2-3 days using something like this:
 
