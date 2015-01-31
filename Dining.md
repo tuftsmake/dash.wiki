@@ -18,10 +18,10 @@ Clicking a menu item brings you to a page with that item's nutritional informati
 
 <http://menus.tufts.edu/foodpro/label.asp?locationNum=11&locationName=Dewick-MacPhie+Dining+Center&dtdate=1%2F31%2F2015&RecNumAndPort=031002%2A4>
 
-I'm not sure if Dewick, Carmichael and others share the same nutritional labels. Judging by the URL structure it seems they don't.
-
-Actually, this URL can be simplified to just:
+This URL can be simplified to just:
 <http://menus.tufts.edu/foodpro/label.asp?RecNumAndPort=031002>
+
+This URL can be used for 'No Cholesterol Egg White' across both Carmichael and Dewick. We could create an immense array with the entire menu of things served in the Dining Halls, but that may be too tedious and difficult to maintain.
 
 ## Notifications
 
