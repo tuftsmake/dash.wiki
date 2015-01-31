@@ -6,22 +6,16 @@ To start, we can parse just the current day's meals in both Dewick and Carmichae
 
 ## URLS we'll use
 
-There's a desktop and a mobile version of each page. I haven't checked, but it's likely that there's a benefit to using one over the other.
+There's a [desktop](http://menus.tufts.edu/foodpro/longmenu.asp?sName=TUFTS+DINING&locationNum=11&locationName=Dewick-MacPhie+Dining+Center&dtdate=1%2F31%2F2015&mealName=Breakfast) and a [mobile](http://menus.tufts.edu/fpmobile/longmenu.asp?sName=TUFTS+DINING&locationNum=11&locationName=Dewick-MacPhie+Dining+Center&dtdate=1%2F31%2F2015&mealName=Breakfast) version of each page. We should use the mobile version because it's slightly lighter.
 
-Desktop:
-<http://menus.tufts.edu/foodpro/longmenu.asp?sName=TUFTS+DINING&locationNum=11&locationName=Dewick-MacPhie+Dining+Center&dtdate=1%2F31%2F2015&mealName=Breakfast>
-
-Mobile:
-<http://menus.tufts.edu/fpmobile/longmenu.asp?sName=TUFTS+DINING&locationNum=11&locationName=Dewick-MacPhie+Dining+Center&dtdate=1%2F31%2F2015&mealName=Breakfast>
-
-Clicking a menu item brings you to a page with that item's nutritional information, like this:
+Clicking a menu item brings you to a page with that item's nutritional information. By default the URLs look like this:
 
 <http://menus.tufts.edu/foodpro/label.asp?locationNum=11&locationName=Dewick-MacPhie+Dining+Center&dtdate=1%2F31%2F2015&RecNumAndPort=031002%2A4>
 
-This URL can be simplified to just:
+But this URL can be simplified to just:
 <http://menus.tufts.edu/foodpro/label.asp?RecNumAndPort=031002>
 
-This URL can be used for 'No Cholesterol Egg White' across both Carmichael and Dewick. We could create an immense array with the entire menu of things served in the Dining Halls, but that may be too tedious and difficult to maintain.
+This URL can be used for 'No Cholesterol Egg White' across both Carmichael and Dewick. We *could* create an immense array with the entire menu of things served in the Dining Halls, but that may be too tedious and difficult to maintain. Instead, loading only the main menu page for the given day, displaying every item within Dash, and using jQuery to dynamically "click" an item and gather its nutritional info when a user wants to know more probably makes the most sense.
 
 ## Notifications
 
