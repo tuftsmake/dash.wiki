@@ -20,6 +20,9 @@ Clicking a menu item brings you to a page with that item's nutritional informati
 
 I'm not sure if Dewick, Carmichael and others share the same nutritional labels. Judging by the URL structure it seems they don't.
 
+Actually, this URL can be simplified to just:
+<http://menus.tufts.edu/foodpro/label.asp?RecNumAndPort=031002>
+
 ## Notifications
 
 Because this is a webapp, push notifications probably won't be possible. Instead, we can notify users when their favorite food will be served within the next 2-3 days using something like this:
