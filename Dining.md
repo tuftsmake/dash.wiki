@@ -4,7 +4,7 @@ Our JS/JQuery-based scraper will look at [Tufts' official dining pages](http://m
 
 To start, we can parse just the current day's meals in both Dewick and Carmichael and display those to the user. Then we can add the remaining locations, and save day-by-day navigation for last.
 
-## URLS
+## URLS we'll use
 
 There's a desktop and a mobile version of each page. I haven't checked, but it's likely that there's a benefit to using one over the other.
 
