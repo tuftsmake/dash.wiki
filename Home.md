@@ -1,1 +1,1 @@
-Welcome to the dash wiki!
+We have a few additional features planned that haven't been worked on yet. Use the navigation on the right to see how we're thinking of implementing each one.
